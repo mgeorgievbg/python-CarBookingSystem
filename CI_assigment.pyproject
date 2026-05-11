@@ -1,0 +1,16 @@
+{
+    "files": [
+        "mainwindow.py",
+        "form.ui",
+        "registration.ui",
+        "appwindow.ui",
+        "booking.ui",
+        "Payment.ui",
+        "loby.ui",
+        "dialog.ui",
+        "aaaaaaaaa.ui",
+        "TestQT.qml",
+        "TestQT.py",
+        "bp2.ui"
+    ]
+}
